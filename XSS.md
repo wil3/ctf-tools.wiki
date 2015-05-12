@@ -30,5 +30,8 @@ urllib.unquote('').decode('utf8')
 US-ASCII characters excluding CTLs, whitespace, DQUOTE, comma, semicolon, and backslash
 
 
-##Cookie Injection
+#Cookie Injection
 
+##Base 64
+
+##URI coding
