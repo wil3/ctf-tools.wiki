@@ -8,4 +8,25 @@ In python to URI decode
 `
 import urllib
 urllib.unquote('').decode('utf8')
+
+
+
+#Characters in cookies
+
+###Include
+
+0x21: !
+
+0x23-2B: #$%&'()*+
+
+0x2D-3A: -./0123456789: 
+
+0x3C-5B: <=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[
+
+0x5D-7E: ]^_`abcdefghijklmnopqrstuvwxyz{|}~
+
+###Exclude
+
+US-ASCII characters excluding CTLs, whitespace, DQUOTE, comma, semicolon, and backslash
+
 `
