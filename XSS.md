@@ -1,6 +1,3 @@
-https://www.owasp.org/index.php/XSS_Filter_Evasion_Cheat_Sheet
-
-http://htmlpurifier.org/live/smoketests/xssAttacks.php
 
 
 In python to URI decode
@@ -35,3 +32,9 @@ US-ASCII characters excluding CTLs, whitespace, DQUOTE, comma, semicolon, and ba
 ##Base 64
 
 ##URI coding
+`eval(decodeURIComponent())`
+
+
+#References
+* https://www.owasp.org/index.php/XSS_Filter_Evasion_Cheat_Sheet
+* http://htmlpurifier.org/live/smoketests/xssAttacks.php
