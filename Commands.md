@@ -13,3 +13,9 @@
 ##For CORS
 
     while true; do echo -e "HTTP/1.x 200 OK\r\nAccess-Control-Allow-Origin: *\r\nContent-Type: application/json" | nc -l 8888; done
+
+
+
+#Python Simple Server
+
+    python -m SimpleHTTPServer
