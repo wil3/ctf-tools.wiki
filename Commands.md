@@ -19,3 +19,7 @@
 #Python Simple Server
 
     python -m SimpleHTTPServer
+
+#Find server ip
+
+    curl 'https://api.ipify.org?format=json'
