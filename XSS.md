@@ -1,3 +1,7 @@
+* Need an automated way to determine the constraints
+* The need to design a method which can specify (payload, constraints) then generate the xss injection
+
+
 #Examples
 
 Use JQuery AJAX get request to CORS configured server
