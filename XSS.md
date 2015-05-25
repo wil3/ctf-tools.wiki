@@ -45,3 +45,6 @@ US-ASCII characters excluding CTLs, whitespace, DQUOTE, comma, semicolon, and ba
 #References
 * https://www.owasp.org/index.php/XSS_Filter_Evasion_Cheat_Sheet
 * http://htmlpurifier.org/live/smoketests/xssAttacks.php
+* http://jscompress.com/
+* http://www.jsnice.org/
+* http://utf-8.jp/public/jjencode.html
